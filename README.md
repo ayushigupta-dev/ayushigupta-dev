@@ -46,11 +46,6 @@ I specialize in frontend engineering with **React.js and TypeScript**, full-stac
 
 ---
 
-## GitHub Statistics
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ayushigupta-dev&show_icons=true&hide_border=true&include_all_commits=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&icon_color=38BDF8" alt="GitHub statistics for ayushigupta-dev" />
-</div>
 
 ## Contribution Streak
 
