@@ -48,15 +48,14 @@ I specialize in frontend engineering with **React.js and TypeScript**, full-stac
 
 
 
-## Contribution Activity
+## Contribution Streak
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ayushigupta-dev&bg_color=0D1117&color=C9D1D9&line=22D3EE&point=38BDF8&area=true&hide_border=true" alt="Contribution activity graph for ayushigupta-dev" />
+  <img src="https://streak-stats.demolab.com?user=ayushigupta-dev&theme=dark&hide_border=true&background=0D1117&ring=22D3EE&fire=38BDF8&currStreakLabel=22D3EE" alt="GitHub contribution streak for ayushigupta-dev" />
 </div>
 
-<sub>Statistics and activity visualizations are generated from public GitHub data by third-party services and may take time to refresh.</sub>
 
----
+
 
 ## Featured Projects
 
