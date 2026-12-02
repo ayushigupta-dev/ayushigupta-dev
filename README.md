@@ -47,17 +47,6 @@ I specialize in frontend engineering with **React.js and TypeScript**, full-stac
 ---
 
 
-## Contribution Streak
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=ayushigupta-dev&theme=dark&hide_border=true&background=0D1117&ring=22D3EE&fire=38BDF8&currStreakLabel=22D3EE" alt="GitHub contribution streak for ayushigupta-dev" />
-</div>
-
-## Most Used Languages
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayushigupta-dev&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9" alt="Most-used programming languages for ayushigupta-dev" />
-</div>
 
 ## Contribution Activity
 
