@@ -15,7 +15,7 @@
 
 ## About Me
 
-I'm **Ayushi Gupta**, a Software Engineer with **3+ years of experience** building scalable, responsive, and user-friendly web applications.
+I'm **Ayushi Gupta**, a Software Engineer with **4+ years of experience** building scalable, responsive, and user-friendly web applications.
 
 I specialize in frontend engineering with **React.js and TypeScript**, full-stack development with **Node.js**, REST APIs, and modern web technologies. I enjoy solving complex engineering problems, creating seamless user experiences, and exploring AI-powered applications.
 
